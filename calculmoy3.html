@@ -1,0 +1,43 @@
+<script>
+    var toip, ai, java, sdn, uml, bdd, moy, Etudiant ;
+
+    function calculmoy(n1) {
+        var t1 = new Array();
+        let som = 0;
+        let i = 1;
+        while (i <= n1) {
+            t1[i] = parseInt(prompt('Entrez la note de la matiere N°= ' + i));
+            let som = som + t1[i];
+            i++;
+        }
+        let moy1 = parseInt(som / n1);
+        return (moy1);
+    }
+
+    function dispaymoy(moy) {
+        switch (true) {
+            case (moy < 10):
+                alert("La moyenne de " + Etudiant + " est de " + moy + " mention insuffisant");
+                break;
+            case (moy < 12):
+                alert("La moyenne de " + Etudiant + " est de " + moy + " mention passable");
+                break;
+            case (moy < 14):
+                alert("La moyenne de " + Etudiant + " est de " + moy + " mention assez-bien");
+                break;
+            case (moy < 16):
+                alert("La moyenne de " + Etudiant + " est de " + moy + " mention bien");
+                break;
+            case (moy < 18):
+                alert("La moyenne de " + Etudiant + " est de " + moy + " tres bien");
+                break;
+            default:
+                alert("La moyenne de " + Etudiant + " est de " + moy + " Excellent");
+        }
+    }
+
+    Etudiant = prompt("Entrez le nom de l'etudiant");
+    var n = prompt("Donnez le nombre des notes");
+    moy2 = calculmoy(n);
+    displymoy(moy2);
+</script>
